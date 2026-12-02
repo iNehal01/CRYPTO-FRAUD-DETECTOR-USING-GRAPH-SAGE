@@ -1,0 +1,2 @@
+# CRYPTO FRAUD DETECTOR USING GRAPH SAGE
+An AI-powered cryptocurrency fraud detection system using GraphSAGE (Graph Sample and Aggregate) to classify Bitcoin transactions as licit (legitimate) or illicit (suspicious/illegal) based on transaction features and graph relationships. Built using Python, PyTorch Geometric, and the Elliptic Bitcoin Dataset, with machine learning evaluation and fraud prediction capabilities.
